@@ -335,18 +335,6 @@ npm test
 
 ---
 
-## Screenshots
-
-> Add screenshots of your running local instance to `docs/screenshots/` and link them below before publishing to GitHub:
-
-- `Landing & Login Page` — `docs/screenshots/landing-login.png`
-- `Dashboard Analytics & Upcoming Interviews` — `docs/screenshots/dashboard.png`
-- `My Applications (Search & Filters)` — `docs/screenshots/applications.png`
-- `Interview Rounds Management` — `docs/screenshots/interviews.png`
-- `Profile Settings` — `docs/screenshots/profile.png`
-
----
-
 ## Code0 AI Development Documentation
 
 > **Transparency Note:** Per project guidelines against fabricating AI usage logs, no Code0 VS Code extension activity was invented during automated scaffolding. When performing interactive development and review inside VS Code with the **Code0 VS Code Extension**, record 3–5 verified sessions below using this exact structure:
