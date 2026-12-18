@@ -269,6 +269,8 @@ The React UI starts on `http://localhost:5173` and proxies `/api` requests to `h
 cd frontend
 npm run build
 ```
+## Screenshots 
+
 <img width="1661" height="1068" alt="Screenshot 2026-12-18 151328" src="https://github.com/user-attachments/assets/17a0b6ec-d36e-4d61-b85d-7e29eb80272e" />
 <img width="1900" height="1018" alt="Screenshot 2026-12-18 151140" src="https://github.com/user-attachments/assets/e10611ef-ca62-42e8-b7f4-99fed38cbab7" />
 <img width="1911" height="1036" alt="Screenshot 2026-12-18 150937" src="https://github.com/user-attachments/assets/9b2d92a3-7c1f-45f4-a078-e98ae4cdd1b7" />
@@ -277,8 +279,54 @@ npm run build
 <img width="1897" height="1021" alt="Screenshot 2026-12-18 151254" src="https://github.com/user-attachments/assets/34a3e925-1e4c-4612-9589-f5d00093b46e" />
 <img width="1905" height="1018" alt="Screenshot 2026-12-18 151316" src="https://github.com/user-attachments/assets/90184a7b-5d07-4010-9176-72d69aeefdfa" />
 
+## Project Demonstration
+[Watch CareerTrack Demo]
+Careertracker.mp4
 ---
+## Experience 
+Code0 was used as an AI-assisted development tool during the development of CareerTrack – Smart Job Application Management System. It supported project understanding, code analysis, debugging, and implementation improvements.
+## Tasks
+Specific Tasks Performed Using Code0
 
+1. Project Architecture Analysis
+
+- Analyzed the MERN stack project structure.
+- Understood the interaction between React frontend, Node.js backend, Express.js APIs, and MongoDB database.
+- Reviewed the organization of frontend and backend folders.
+
+2. Backend API Development and Review
+
+- Reviewed REST API routes and controllers.
+- Analyzed CRUD operations for job applications.
+- Reviewed authentication and request-handling logic.
+
+3. MongoDB Database Integration
+
+- Analyzed MongoDB Atlas connectivity.
+- Reviewed Mongoose schemas and database operations.
+- Identified potential database connection and data-handling issues.
+
+4. Frontend and Backend Integration
+
+- Reviewed React components and API communication.
+- Analyzed login, registration, application forms, and dashboard functionality.
+- Checked frontend data flow and API response handling.
+
+5. Debugging and Code Quality
+
+- Used AI assistance to investigate potential frontend and backend errors.
+- Reviewed input validation and error handling.
+- Identified possible improvements and testing scenarios.
+
+Outcome
+
+Code0-assisted analysis helped improve understanding of the application architecture, identify potential issues, and support development and debugging throughout the CareerTrack project.
+
+Project Verification
+
+- Screenshots of AI-assisted development activities.
+- Project source code and GitHub repository.
+- Application demonstration video.
 ## API Documentation
 
 All protected endpoints require the header:
