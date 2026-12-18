@@ -271,13 +271,19 @@ npm run build
 ```
 ## Screenshots 
 
-<img width="1661" height="1068" alt="Screenshot 2026-12-18 151328" src="https://github.com/user-attachments/assets/17a0b6ec-d36e-4d61-b85d-7e29eb80272e" />
-<img width="1900" height="1018" alt="Screenshot 2026-12-18 151140" src="https://github.com/user-attachments/assets/e10611ef-ca62-42e8-b7f4-99fed38cbab7" />
-<img width="1911" height="1036" alt="Screenshot 2026-12-18 150937" src="https://github.com/user-attachments/assets/9b2d92a3-7c1f-45f4-a078-e98ae4cdd1b7" />
-<img width="1901" height="1001" alt="Screenshot 2026-12-18 151210" src="https://github.com/user-attachments/assets/43a9d2dc-afb3-4bcf-bf48-93ed9fa754c6" />
-<img width="1858" height="1017" alt="Screenshot 2026-12-18 151231" src="https://github.com/user-attachments/assets/366ac28a-1c28-4caa-aad5-4ce7322d2d9d" />
-<img width="1897" height="1021" alt="Screenshot 2026-12-18 151254" src="https://github.com/user-attachments/assets/34a3e925-1e4c-4612-9589-f5d00093b46e" />
-<img width="1905" height="1018" alt="Screenshot 2026-12-18 151316" src="https://github.com/user-attachments/assets/90184a7b-5d07-4010-9176-72d69aeefdfa" />
+> - **Login Page:** '<img width="1661" height="1068" alt="Screenshot 2026-12-18 151328" src="https://github.com/user-attachments/assets/17a0b6ec-d36e-4d61-b85d-7e29eb80272e" />'
+
+> - **Home Page:** '<img width="1900" height="1018" alt="Screenshot 2026-12-18 151140" src="https://github.com/user-attachments/assets/e10611ef-ca62-42e8-b7f4-99fed38cbab7" />'
+
+> - **DashBoard:** '<img width="1911" height="1036" alt="Screenshot 2026-12-18 150937" src="https://github.com/user-attachments/assets/9b2d92a3-7c1f-45f4-a078-e98ae4cdd1b7" />'
+
+> - **My applications:** '<img width="1901" height="1001" alt="Screenshot 2026-12-18 151210" src="https://github.com/user-attachments/assets/43a9d2dc-afb3-4bcf-bf48-93ed9fa754c6" />'
+
+> - **Add Application:** '<img width="1858" height="1017" alt="Screenshot 2026-12-18 151231" src="https://github.com/user-attachments/assets/366ac28a-1c28-4caa-aad5-4ce7322d2d9d" />'
+
+> - **Interviews:**' <img width="1897" height="1021" alt="Screenshot 2026-12-18 151254" src="https://github.com/user-attachments/assets/34a3e925-1e4c-4612-9589-f5d00093b46e" />'
+
+> - **Profile:**' <img width="1905" height="1018" alt="Screenshot 2026-12-18 151316" src="https://github.com/user-attachments/assets/90184a7b-5d07-4010-9176-72d69aeefdfa" />'
 
 ## Project Demonstration
 [Watch CareerTrack Demo]
